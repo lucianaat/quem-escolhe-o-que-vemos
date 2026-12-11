@@ -1,0 +1,101 @@
+[
+  {
+    "id": "feed-cartas",
+    "file": "downloads/meu-feed-ideal-cartas.pdf",
+    "title": "Meu feed ideal · Cartas",
+    "description": "Postagens fictícias para os grupos escolherem e ordenarem seis publicações.",
+    "category": "feed",
+    "pages": 3,
+    "bytes": 25158352,
+    "format": "PDF",
+    "preview": "assets/feed-cartas.jpg"
+  },
+  {
+    "id": "feed-ficha",
+    "file": "downloads/meu-feed-ideal-ficha.pdf",
+    "title": "Meu feed ideal · Ficha de montagem",
+    "description": "Seis espaços para organizar as postagens e registrar o critério das escolhas.",
+    "category": "feed",
+    "pages": 1,
+    "bytes": 70656,
+    "format": "PDF",
+    "preview": "assets/feed-ficha.jpg"
+  },
+  {
+    "id": "alg-cartas",
+    "file": "downloads/algoritmos-diferentes-cartas.pdf",
+    "title": "Algoritmos diferentes · Cartas",
+    "description": "Um novo conjunto de postagens para explorar objetivos de recomendação.",
+    "category": "algoritmos",
+    "pages": 2,
+    "bytes": 11002536,
+    "format": "PDF",
+    "preview": "assets/alg-cartas.jpg"
+  },
+  {
+    "id": "alg-missoes",
+    "file": "downloads/algoritmos-diferentes-missoes.pdf",
+    "title": "Algoritmos diferentes · Missões secretas",
+    "description": "Seis critérios de recomendação. Recorte e entregue uma missão a cada grupo.",
+    "category": "algoritmos",
+    "pages": 1,
+    "bytes": 72581,
+    "format": "PDF",
+    "preview": "assets/alg-missoes.jpg"
+  },
+  {
+    "id": "perfil",
+    "file": "downloads/perfil-alex-martins.png",
+    "title": "Perfil fictício · Alex Martins",
+    "description": "O mesmo perfil de interesses e interações para todas as equipes.",
+    "category": "algoritmos",
+    "pages": null,
+    "bytes": 1839215,
+    "format": "PNG",
+    "preview": "assets/perfil.jpg"
+  },
+  {
+    "id": "alg-ficha",
+    "file": "downloads/algoritmos-diferentes-ficha.pdf",
+    "title": "Algoritmos diferentes · Ficha de montagem",
+    "description": "Organização das seis recomendações para Alex e justificativa da seleção e da ordem.",
+    "category": "algoritmos",
+    "pages": 1,
+    "bytes": 433225,
+    "format": "PDF",
+    "preview": "assets/alg-ficha.jpg"
+  },
+  {
+    "id": "bolha-noticias",
+    "file": "downloads/dentro-da-bolha-noticias.pdf",
+    "title": "Dentro da bolha · Notícias dos alunos",
+    "description": "Seis notícias fictícias. Distribua uma a cada grupo antes da discussão.",
+    "category": "bolha",
+    "pages": 2,
+    "bytes": 73221,
+    "format": "PDF",
+    "preview": "assets/bolha-noticias.jpg"
+  },
+  {
+    "id": "bolha-ficha",
+    "file": "downloads/dentro-da-bolha-ficha.pdf",
+    "title": "Dentro da bolha · Ficha de interpretação",
+    "description": "Perguntas para o grupo registrar sua compreensão da notícia recebida.",
+    "category": "bolha",
+    "pages": 1,
+    "bytes": 70026,
+    "format": "PDF",
+    "preview": "assets/bolha-ficha.jpg"
+  },
+  {
+    "id": "bolha-docente",
+    "file": "downloads/dentro-da-bolha-roteiro-professor.pdf",
+    "title": "Dentro da bolha · Roteiro do professor",
+    "description": "Notícia integral, correspondência das versões e orientações para a revelação.",
+    "category": "professor",
+    "pages": 2,
+    "bytes": 73194,
+    "format": "PDF",
+    "preview": "assets/bolha-docente.jpg"
+  }
+]
